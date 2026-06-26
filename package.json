@@ -1,0 +1,15 @@
+{
+  "name": "airguard-ai",
+  "version": "1.0.0",
+  "description": "AirGuard AI - Urban Air Quality Intelligence Platform",
+  "scripts": {
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "install:all": "cd backend && npm install ; cd ../frontend && npm install"
+  },
+  "keywords": ["air-quality", "ai", "geospatial", "hackathon"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
